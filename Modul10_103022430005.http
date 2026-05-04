@@ -1,0 +1,6 @@
+@Modul10_103022430005_HostAddress = http://localhost:5042
+
+GET {{Modul10_103022430005_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
