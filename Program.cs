@@ -25,7 +25,6 @@ namespace Modul10_103022430005
 
             app.UseAuthorization();
 
-
             app.MapControllers();
 
             app.Run();
